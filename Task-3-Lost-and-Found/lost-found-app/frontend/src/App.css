@@ -1,0 +1,209 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #172033;
+}
+
+.navbar {
+  background: white;
+  padding: 18px 8%;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.navbar h2 {
+  color: #3157d5;
+  margin: 0;
+}
+
+.navbar span {
+  color: #64748b;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 24px;
+}
+
+.hero {
+  background: #e9efff;
+  padding: 45px;
+  border-radius: 16px;
+  margin-bottom: 30px;
+}
+
+.eyebrow {
+  color: #3157d5;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin: 12px 0;
+}
+
+.hero p {
+  color: #64748b;
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 35px;
+}
+
+.controls input,
+.controls select {
+  padding: 13px;
+  border: 1px solid #dce1eb;
+  border-radius: 8px;
+  background: white;
+  font-size: 14px;
+}
+
+.controls input {
+  flex: 1;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.section-heading span {
+  color: #64748b;
+}
+
+.item-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.item-card {
+  background: white;
+  padding: 22px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.item-card h3 {
+  margin: 18px 0 8px;
+}
+
+.item-card p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.status {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.status.lost {
+  background: #fff0e5;
+  color: #c45b16;
+}
+
+.status.found {
+  background: #e1f7eb;
+  color: #18834b;
+}
+
+.item-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 20px;
+  font-size: 13px;
+  color: #64748b;
+}
+
+@media (max-width: 700px) {
+  .item-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 27px;
+  }
+
+  .controls {
+    flex-direction: column;
+  }
+}
+.hero h1 {
+  color: #172033;
+}
+
+.controls select {
+  color: #172033;
+  min-width: 130px;
+}
+
+.report-form {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 500px;
+}
+
+.report-form input,
+.report-form select {
+  padding: 12px;
+  border: 1px solid #dce1eb;
+  border-radius: 8px;
+}
+
+.report-form button,
+.controls button {
+  padding: 12px 18px;
+  background: #3157d5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.report-form button[type="button"] {
+  background: #64748b;
+}
+.card-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.card-actions button {
+  flex: 1;
+  padding: 9px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #3157d5;
+  color: white;
+}
+
+.card-actions button:last-child {
+  background: #dc4545;
+}
